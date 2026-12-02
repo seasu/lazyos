@@ -90,15 +90,15 @@ flowchart LR
 
 LazyOS 以實際專案驗證自己的工作哲學。正式規範與持續研究採雙軌管理：知識可以持續累積，不必每次都提升版本。
 
-### 雙軌演進架構（Dual-track Evolution）
-
-![LazyOS 雙軌演進架構：正式規範與持續研究分離，證據支持及所有者確認後才更新核心](assets/dual-track.svg)
-
 ### 演進飛輪（Evolution Flywheel）
 
 ![LazyOS 演進飛輪：實際工作、觀察成果、累積知識、提出改善、證據驗證、確認採用](assets/evolution-flywheel.svg)
 
-飛輪是概念示意，不代表每輪都必須改版或採用提案；下圖補充證據不足與排除的決策路徑。
+飛輪是概念示意，不代表每輪都必須改版或採用提案。
+
+### 雙軌演進架構（Dual-track Evolution）
+
+下圖以 GitHub 原生 Mermaid 呈現正式規範、研究軌道與證據不足或排除的決策路徑。
 
 ```mermaid
 flowchart TD
@@ -137,7 +137,7 @@ flowchart TD
 | EVOLUTION | Learn from Practice. Evolve through Evidence. |
 | IMPLEMENTATION | One File. Any AI. Zero Framework. |
 
-這五層是長期哲學的解說，不是新增的強制流程或核心規則。正式規範仍以 AGENTS.md 為準。三張 SVG 圖檔保存在 assets/，由 README 與設計紀錄共用，供人類與其他 AI 閱讀、修改及延續討論。
+這五層是長期哲學的解說，不是新增的強制流程或核心規則。正式規範仍以 AGENTS.md 為準。圖示優先採用 GitHub 原生 Mermaid；僅在環形飛輪或品牌視覺等有明確價值的情境保留 SVG，由 README 與設計紀錄共用。避免為同一概念維護重複圖檔，不引入額外渲染工具。
 
 ## LazyOS 文件架構
 
