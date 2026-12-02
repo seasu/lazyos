@@ -84,6 +84,37 @@ flowchart LR
 
 同一任務只有一個有效交付者。原 AI 恢復額度不自動取得舊任務執行權。這是協作原則，並非已部署的自動調度或技術鎖。
 
+## LazyOS 如何持續演進？
+
+**Learn from Practice. Evolve through Evidence.**
+
+LazyOS 以實際專案驗證自己的工作哲學。正式規範與持續研究採雙軌管理：知識可以持續累積，不必每次都提升版本。
+
+```mermaid
+flowchart TD
+ S["Stable Track｜AGENTS.md v4.2"] --> P["實際專案與共同創造"]
+ P --> O["觀察成果、問題與反例"]
+ O --> D["Evolution Track｜DESIGN-NOTES.md"]
+ D --> I["GitHub Issues｜研究與證據"]
+ I --> V["在實際工作中驗證"]
+ V --> Q{"有足夠證據支持改善？"}
+ Q -->|"證據不足"| I
+ Q -->|"無益"| R["記錄排除理由"]
+ Q -->|"有"| H["所有者確認"]
+ H -->|"必要時更新"| S
+```
+
+| 軌道 | 用途 |
+| --- | --- |
+| Stable Track | [AGENTS.md](AGENTS.md)：正式生效的核心規範，目前 v4.2 |
+| Evolution Track | [DESIGN-NOTES.md](DESIGN-NOTES.md) 與 [研究 Issue #1](https://github.com/seasu/lazyos/issues/1)：保留假設、設計脈絡、實證、反例及改善建議 |
+
+日常工作方法在授權內自主改善；核心規範及專案升級須所有者明確確認。沒有足夠證據就不升格，無益的改善可排除。優先從真實工作學習，不另建研究平台或固定角色。
+
+目前候選方向：自我演進、能力感知、最小人類負擔、預設可回復、知識複利。詳見設計紀錄第 15 節。這些是待驗證的研究方向，而非已實現的自動功能。
+
+**知識持續累積，規範持續精簡，能力持續進化。**
+
 ## LazyOS 文件架構
 
 ```mermaid
