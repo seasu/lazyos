@@ -45,14 +45,30 @@ flowchart LR
 
 同一任務只有一個有效交付者。原 AI 恢復額度不自動取得舊任務執行權。這是協作原則，並非已部署的自動調度或技術鎖。
 
-## 文件與設計脈絡
+## LazyOS 文件架構
 
-| 文件 | 用途 |
-| --- | --- |
-| [AGENTS.md](AGENTS.md) | 唯一必要的核心執行規範 |
-| [DESIGN-NOTES.md](DESIGN-NOTES.md) | 概念示意、實例、設計決策、取捨、演進脈絡及待驗證議題 |
+```mermaid
+flowchart TD
+ L["LazyOS — One File. Any AI. Zero Framework."]
+ L --> R["README.md｜認識與使用 LazyOS"]
+ L --> A["AGENTS.md｜核心執行規範"]
+ L --> D["DESIGN-NOTES.md｜設計哲學與演進脈絡"]
+ R --> H["一般使用者"]
+ A --> E["執行工作的 AI"]
+ D --> C["人類與 AI 共同研究及優化"]
+```
 
-想了解 LazyOS 為什麼這樣設計，或與其他 AI 繼續討論與優化，先閱讀 DESIGN-NOTES.md。使用 LazyOS 工作不必複製此解說文件，也不需要額外建立角色或框架。
+| 文件 | 主要讀者 | 用途 |
+| --- | --- | --- |
+| [README.md](README.md) | 一般使用者 | 核心理念、架構示意、工作方式、跨 AI 交接及使用說明 |
+| [AGENTS.md](AGENTS.md) | 執行工作的 AI | 正式核心規範，唯一必要的工作檔案，可獨立使用 |
+| [DESIGN-NOTES.md](DESIGN-NOTES.md) | 人類與共同參與設計的 AI | 設計哲學、概念圖、實例、決策理由、被排除的方案、演進紀錄及待驗證議題 |
+
+**只想使用 LazyOS？** 只需 AGENTS.md，不必複製其他文件。
+
+**想理解、討論或改善 LazyOS？** 從 README.md 了解全貌，再閱讀 AGENTS.md 與 DESIGN-NOTES.md，讓不同 AI 能基於同一套設計背景繼續討論。
+
+這三份文件是不同用途的知識入口，不是三個軟體元件，也不增加使用 LazyOS 所需的執行依賴。正式行為規範仍以 AGENTS.md 為準。
 
 ## 使用
 
