@@ -271,6 +271,16 @@ Human by Exception 是減少被迫介入，不是禁止人類主動參與。人�
 
 2026-12-02 確認採用持續演進機制。Stable Track 保存正式核心規範（目前 v4.2）；Evolution Track 保存研究、候選概念、實證與取捨。知識更新不等於核心版本升級。
 
+### 雙軌演進架構（Dual-track Evolution）
+
+![LazyOS 雙軌演進架構：正式規範與持續研究分離，證據支持及所有者確認後才更新核心](assets/dual-track.svg)
+
+### 演進飛輪（Evolution Flywheel）
+
+![LazyOS 演進飛輪：實際工作、觀察成果、累積知識、提出改善、證據驗證、確認採用](assets/evolution-flywheel.svg)
+
+飛輪是概念示意，不代表每輪都必須改版或採用提案；下圖補充證據不足與排除的決策路徑。
+
 ```mermaid
 flowchart TD
  P["實際專案與共同討論"] --> O["觀察成果、問題與反例"]
@@ -304,3 +314,18 @@ flowchart TD
 日常工作方法可在授權內改善；專案規範依專案授權；核心規範變更及各專案升級須所有者明確確認。維持最小必要流程，禁止擅自新增服務、費用或權限。研究排程只是觀察與整理機制，不代表具備跨平台派發、技術鎖或自動修復能力。公開紀錄不得包含私密聊天或敏感資料。
 
 **知識持續累積，規範持續精簡，能力持續進化。**
+
+## 16. LazyOS 的完整長期哲學
+
+![LazyOS 長期哲學：WHY、PHILOSOPHY、METHOD、EVOLUTION、IMPLEMENTATION 五層架構](assets/long-term-philosophy.svg)
+
+| 層次 | 核心理念 |
+| --- | --- |
+| WHY | Think More. Do Less. — 讓人類專注於思考與創造 |
+| PHILOSOPHY | Human Intent. AI Execution. — 人類主導意圖，AI 自主執行 |
+| METHOD | Design Together. Execute Autonomously. Verify Against Intent. |
+| EVOLUTION | Learn from Practice. Evolve through Evidence. |
+| IMPLEMENTATION | One File. Any AI. Zero Framework. |
+
+這五層是長期哲學的解說，不是新增的強制流程或核心規則。正式規範仍以 AGENTS.md 為準。三張 SVG 圖檔保存在 assets/，由 README 與設計紀錄共用，供人類與其他 AI 閱讀、修改及延續討論。
+
