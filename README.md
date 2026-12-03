@@ -121,7 +121,15 @@ flowchart TD
 
 日常工作方法在授權內自主改善；核心規範及專案升級須所有者明確確認。沒有足夠證據就不升格，無益的改善可排除。優先從真實工作學習，不另建研究平台或固定角色。
 
-目前候選方向：自我演進、能力感知、最小人類負擔、預設可回復、知識複利。詳見設計紀錄第 15 節。這些是待驗證的研究方向，而非已實現的自動功能。
+目前候選方向：自我演進、能力感知、最小人類負擔、預設可回復、知識複利，以及 AI Native Assurance（AI 原生品質保障）。詳見設計紀錄第 15、17 節。這些是待驗證的研究方向，而非已實現的自動功能。
+
+### AI Native Assurance｜AI 原生品質保障（研究候選）
+
+**消除的是流程負擔，而不是品質要求；減少的是人工審查，而不是驗證強度。**
+
+品質、安全、隱私及可靠性應在設計與執行時主動考量，而不是等工作完成才補上。AI 依實際風險自主組合必要職能、客觀測試與獨立驗證；功能完成、CI 通過或部署成功不等於 Production Ready。發布前需要足夠證據與既有授權，重大缺陷或關鍵驗證缺失應阻止正式發布。高風險或依法必須進行的人工審核不能任意取消。
+
+研究概念：Quality & Safety by Design、Risk-based Assurance、Evidence-based Verification、Production Readiness、Post-release Assurance。完整討論脈絡、Mermaid 示意、實際驗證方向及採用條件見 [DESIGN-NOTES.md 第 17 節](DESIGN-NOTES.md)；研究證據集中於 [Evolution Track #1](https://github.com/seasu/lazyos/issues/1)。目前未升格為核心規範，也不代表任何專案已通過資安或正式發布驗收。
 
 **知識持續累積，規範持續精簡，能力持續進化。**
 
