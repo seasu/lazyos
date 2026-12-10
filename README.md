@@ -1,4 +1,4 @@
-# LazyOS v4.2
+# LazyOS v4.3
 
 **Think More. Do Less. Human Intent. AI Execution.**
 
@@ -8,7 +8,11 @@
 
 LazyOS 是工作哲學，不是需要安裝的協調框架。AI 自主引入必要職能，人類與 AI 共同確認想要的成果，由 AI 自主執行並依原始意圖驗證。
 
-## v4.2：Resilient Autonomous Collaboration
+## v4.3：Autonomous Project Lifecycle
+
+新增專案初始化、既有專案導入、安全升級、分層知識及授權內經驗回饋。產品設計意圖、完整交付與品質安全要求融入既有工作原則；實際效益仍由 Evolution Track 驗證。
+
+## 延續 v4.2：Resilient Autonomous Collaboration
 
 保留十項最高工作原則，強化三個實際能力：
 
@@ -45,6 +49,47 @@ LazyOS 是工作哲學，不是需要安裝的協調框架。AI 自主引入必�
 | 在現有能力內安全接續工作 | 無限額度、保證常駐或已實現的自動跨平台調度 |
 
 **人類不必管理工作，但可以享受共同創造的過程。**
+
+## 快速開始｜一句話使用 LazyOS
+
+**Bring an idea. Not a setup.**
+
+在具備 GitHub 或本機檔案操作能力的 AI 中，直接使用以下自然語言指令。不需要安裝 LazyOS、CLI 或固定專案範本。
+
+### 建立新專案（Bootstrap）
+
+```text
+使用 https://github.com/seasu/lazyos 建立我的新專案。
+產品構想：［描述你想做的產品］
+```
+
+AI 應主動取得已核准版本、確認產品定位與設計方向、建立最小必要架構及 PROJECT.md。可使用你已建立的空白 Repo，或在確認名稱、所有者、可見性及授權後代為建立。
+
+### 導入既有專案（Adopt）
+
+```text
+將目前的專案導入 https://github.com/seasu/lazyos。
+```
+
+AI 應盤點既有規範與文件、保留專案知識、安全引入 AGENTS.md，並驗證沒有遺漏或衝突。
+
+### 更新 LazyOS（Upgrade）
+
+```text
+將目前的專案更新至 https://github.com/seasu/lazyos 的最新正式版本。
+```
+
+AI 應核對可信來源、版本差異、相容性與回復方式，保留 PROJECT.md 及既有知識，不擅自升級其他專案。
+
+### 日常工作與跨 AI 接續
+
+已導入 LazyOS 後，直接描述想完成的成果即可。換用其他 AI 時，可說：
+
+```text
+依照 AGENTS.md 與 PROJECT.md 接續目前的工作，確認最新狀態與有效交付權，完成並驗證成果。
+```
+
+AI 在實際能力與授權範圍內自主執行；缺少工具或權限時應說明限制，不假裝完成。專案經驗僅在授權內回饋 Evolution Track。
 
 ## 使用情境
 
@@ -102,7 +147,7 @@ LazyOS 以實際專案驗證自己的工作哲學。正式規範與持續研究�
 
 ```mermaid
 flowchart TD
- S["Stable Track｜AGENTS.md v4.2"] --> P["實際專案與共同創造"]
+ S["Stable Track｜AGENTS.md v4.3"] --> P["實際專案與共同創造"]
  P --> O["觀察成果、問題與反例"]
  O --> D["Evolution Track｜DESIGN-NOTES.md"]
  D --> I["GitHub Issues｜研究與證據"]
@@ -116,7 +161,7 @@ flowchart TD
 
 | 軌道 | 用途 |
 | --- | --- |
-| Stable Track | [AGENTS.md](AGENTS.md)：正式生效的核心規範，目前 v4.2 |
+| Stable Track | [AGENTS.md](AGENTS.md)：正式生效的核心規範，目前 v4.3 |
 | Evolution Track | [DESIGN-NOTES.md](DESIGN-NOTES.md) 與 [研究 Issue #1](https://github.com/seasu/lazyos/issues/1)：保留假設、設計脈絡、實證、反例及改善建議 |
 
 日常工作方法在授權內自主改善；核心規範及專案升級須所有者明確確認。沒有足夠證據就不升格，無益的改善可排除。優先從真實工作學習，不另建研究平台或固定角色。
@@ -129,7 +174,7 @@ flowchart TD
 
 品質、安全、隱私及可靠性應在設計與執行時主動考量，而不是等工作完成才補上。AI 依實際風險自主組合必要職能、客觀測試與獨立驗證；功能完成、CI 通過或部署成功不等於 Production Ready。發布前需要足夠證據與既有授權，重大缺陷或關鍵驗證缺失應阻止正式發布。高風險或依法必須進行的人工審核不能任意取消。
 
-研究概念：Quality & Safety by Design、Risk-based Assurance、Evidence-based Verification、Production Readiness、Post-release Assurance。完整討論脈絡、Mermaid 示意、實際驗證方向及採用條件見 [DESIGN-NOTES.md 第 17 節](DESIGN-NOTES.md)；研究證據集中於 [Evolution Track #1](https://github.com/seasu/lazyos/issues/1)。目前未升格為核心規範，也不代表任何專案已通過資安或正式發布驗收。
+研究概念：Quality & Safety by Design、Risk-based Assurance、Evidence-based Verification、Production Readiness、Post-release Assurance。完整討論脈絡、Mermaid 示意、實際驗證方向及採用條件見 [DESIGN-NOTES.md 第 17 節](DESIGN-NOTES.md)；研究證據集中於 [Evolution Track #1](https://github.com/seasu/lazyos/issues/1)。v4.3 採用通用品質安全行為；具體保障方法及成效仍屬研究，不代表任何專案已通過資安或正式發布驗收。
 
 **知識持續累積，規範持續精簡，能力持續進化。**
 
@@ -172,11 +217,11 @@ flowchart TD
 
 這三份文件是不同用途的知識入口，不是三個軟體元件，也不增加使用 LazyOS 所需的執行依賴。正式行為規範仍以 AGENTS.md 為準。
 
-## 使用
+## 手動導入（備用方式）
 
 1. 下載 [AGENTS.md](AGENTS.md)，放進你的工作目錄。
 2. 在該目錄啟動 AI，直接交代任務。
-3. 專案專屬的指引寫在 `<!-- LAZYOS:END -->` 這一行下面。
+3. 專案專屬指引獨立保存於 PROJECT.md；按需連結既有領域文件。
 
 同一目錄如果有 CLAUDE.md 或 GEMINI.md，部分平台會優先讀它們而略過 AGENTS.md。這時在它們裡面寫一句「請先讀 AGENTS.md」。
 
@@ -205,12 +250,42 @@ flowchart TD
 
 不要直接複製覆蓋。macOS 檔名預設不分大小寫，小寫的 agents.md 也會被蓋掉。
 
-把 LazyOS 的內容貼到原檔最上面，包含開頭與結束標記。原本的專案指引留在結束標記下面。
+先保存原檔與基準版本，將原本專案指引安全遷移至 PROJECT.md 或既有文件，核對無遺漏後再引入完整 LazyOS 核心。
 
 團隊共用的儲存庫要先想清楚。提交之後，同事使用的 AI 也會讀到 LazyOS。
 
 ## 更新
 
-明確指示 AI「更新 LazyOS」即授權此次更新。AI 應從檔案開頭標記的來源取得新版，核對版本及差異，只替換開始與結束標記之間的完整區塊（含標記），驗證專案指引保持不動。不得自行更新既有專案或修改最高原則。
+明確指示 AI「更新 LazyOS」即授權此次更新。AI 應從可信上游取得已核准新版，核對版本及差異，先安全遷移舊版混合指引，再完整替換共用 AGENTS.md，核對 PROJECT.md 與既有知識保持完整。不得自行更新既有專案或修改最高原則。
 
 目前版本寫在 AGENTS.md 第一行的標記裡。
+
+## v4.3 整體架構
+
+```mermaid
+flowchart TD
+ H["Human Intent｜產品構想與授權"] --> A["LazyOS AGENTS.md｜共用核心"]
+ A --> L["Bootstrap / Adopt / Upgrade"]
+ L --> P["PROJECT.md｜專案意圖與規範"]
+ P --> K["Domain Knowledge｜按需載入"]
+ K --> W["自主設計、開發、驗證與學習"]
+ W --> O["Complete Product Delivery｜完整產品交付"]
+ W --> F["授權內事件式經驗回饋"]
+ F --> R["Evolution Track｜自主研究與跨專案驗證"]
+ R --> Q{"證據充分且所有者核准？"}
+ Q -->|"是：正式版本"| A
+ Q -->|"否：繼續研究或排除"| R
+```
+
+Every Project Teaches. Every Project Benefits.
+
+### 新版架構如何分工？
+
+| 層級 | 責任 |
+| --- | --- |
+| AGENTS.md | 同版本共用核心，定義 AI 如何工作 |
+| PROJECT.md | 專案目標、設計意圖、限制及知識索引 |
+| 領域文件 | 按需維護產品、設計、工程及架構知識 |
+| Evolution Track | 接收已授權經驗、主動研究、驗證與提出演進候選 |
+
+完整架構與遷移設計見 [DESIGN-NOTES.md 第 18 節](DESIGN-NOTES.md#18-v43--autonomous-project-lifecycle2026-12-10)。圖示為行為架構，不代表已部署常駐代理。
