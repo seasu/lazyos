@@ -50,6 +50,47 @@ LazyOS 是工作哲學，不是需要安裝的協調框架。AI 自主引入必�
 
 **人類不必管理工作，但可以享受共同創造的過程。**
 
+## 快速開始｜一句話使用 LazyOS
+
+**Bring an idea. Not a setup.**
+
+在具備 GitHub 或本機檔案操作能力的 AI 中，直接使用以下自然語言指令。不需要安裝 LazyOS、CLI 或固定專案範本。
+
+### 建立新專案（Bootstrap）
+
+```text
+使用 https://github.com/seasu/lazyos 建立我的新專案。
+產品構想：［描述你想做的產品］
+```
+
+AI 應主動取得已核准版本、確認產品定位與設計方向、建立最小必要架構及 PROJECT.md。可使用你已建立的空白 Repo，或在確認名稱、所有者、可見性及授權後代為建立。
+
+### 導入既有專案（Adopt）
+
+```text
+將目前的專案導入 https://github.com/seasu/lazyos。
+```
+
+AI 應盤點既有規範與文件、保留專案知識、安全引入 AGENTS.md，並驗證沒有遺漏或衝突。
+
+### 更新 LazyOS（Upgrade）
+
+```text
+將目前的專案更新至 https://github.com/seasu/lazyos 的最新正式版本。
+```
+
+AI 應核對可信來源、版本差異、相容性與回復方式，保留 PROJECT.md 及既有知識，不擅自升級其他專案。
+
+### 日常工作與跨 AI 接續
+
+已導入 LazyOS 後，直接描述想完成的成果即可。換用其他 AI 時，可說：
+
+```text
+依照 AGENTS.md 與 PROJECT.md 接續目前的工作，確認最新狀態與有效交付權，完成並驗證成果。
+```
+
+AI 在實際能力與授權範圍內自主執行；缺少工具或權限時應說明限制，不假裝完成。專案經驗僅在授權內回饋 Evolution Track。
+
 ## 使用情境
 
 | 目標 | AI 應自行判斷的工作 |
@@ -176,7 +217,7 @@ flowchart TD
 
 這三份文件是不同用途的知識入口，不是三個軟體元件，也不增加使用 LazyOS 所需的執行依賴。正式行為規範仍以 AGENTS.md 為準。
 
-## 使用
+## 手動導入（備用方式）
 
 1. 下載 [AGENTS.md](AGENTS.md)，放進你的工作目錄。
 2. 在該目錄啟動 AI，直接交代任務。
@@ -219,11 +260,7 @@ flowchart TD
 
 目前版本寫在 AGENTS.md 第一行的標記裡。
 
-## 一句話開始
-
-「使用 https://github.com/seasu/lazyos 建立這個專案：……」
-
-AI 在實際工具與授權範圍內取得正式核心、共同設計、初始化及驗證。既有專案可說「導入 LazyOS」，升級可說「更新 LazyOS」。不需要安裝 CLI 或建立固定模板。
+## v4.3 整體架構
 
 ```mermaid
 flowchart TD
