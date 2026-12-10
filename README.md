@@ -1,4 +1,4 @@
-# LazyOS v4.2
+# LazyOS v4.3
 
 **Think More. Do Less. Human Intent. AI Execution.**
 
@@ -8,7 +8,11 @@
 
 LazyOS 是工作哲學，不是需要安裝的協調框架。AI 自主引入必要職能，人類與 AI 共同確認想要的成果，由 AI 自主執行並依原始意圖驗證。
 
-## v4.2：Resilient Autonomous Collaboration
+## v4.3：Autonomous Project Lifecycle
+
+新增專案初始化、既有專案導入、安全升級、分層知識及授權內經驗回饋。產品設計意圖、完整交付與品質安全要求融入既有工作原則；實際效益仍由 Evolution Track 驗證。
+
+## 延續 v4.2：Resilient Autonomous Collaboration
 
 保留十項最高工作原則，強化三個實際能力：
 
@@ -102,7 +106,7 @@ LazyOS 以實際專案驗證自己的工作哲學。正式規範與持續研究�
 
 ```mermaid
 flowchart TD
- S["Stable Track｜AGENTS.md v4.2"] --> P["實際專案與共同創造"]
+ S["Stable Track｜AGENTS.md v4.3"] --> P["實際專案與共同創造"]
  P --> O["觀察成果、問題與反例"]
  O --> D["Evolution Track｜DESIGN-NOTES.md"]
  D --> I["GitHub Issues｜研究與證據"]
@@ -116,7 +120,7 @@ flowchart TD
 
 | 軌道 | 用途 |
 | --- | --- |
-| Stable Track | [AGENTS.md](AGENTS.md)：正式生效的核心規範，目前 v4.2 |
+| Stable Track | [AGENTS.md](AGENTS.md)：正式生效的核心規範，目前 v4.3 |
 | Evolution Track | [DESIGN-NOTES.md](DESIGN-NOTES.md) 與 [研究 Issue #1](https://github.com/seasu/lazyos/issues/1)：保留假設、設計脈絡、實證、反例及改善建議 |
 
 日常工作方法在授權內自主改善；核心規範及專案升級須所有者明確確認。沒有足夠證據就不升格，無益的改善可排除。優先從真實工作學習，不另建研究平台或固定角色。
@@ -129,7 +133,7 @@ flowchart TD
 
 品質、安全、隱私及可靠性應在設計與執行時主動考量，而不是等工作完成才補上。AI 依實際風險自主組合必要職能、客觀測試與獨立驗證；功能完成、CI 通過或部署成功不等於 Production Ready。發布前需要足夠證據與既有授權，重大缺陷或關鍵驗證缺失應阻止正式發布。高風險或依法必須進行的人工審核不能任意取消。
 
-研究概念：Quality & Safety by Design、Risk-based Assurance、Evidence-based Verification、Production Readiness、Post-release Assurance。完整討論脈絡、Mermaid 示意、實際驗證方向及採用條件見 [DESIGN-NOTES.md 第 17 節](DESIGN-NOTES.md)；研究證據集中於 [Evolution Track #1](https://github.com/seasu/lazyos/issues/1)。目前未升格為核心規範，也不代表任何專案已通過資安或正式發布驗收。
+研究概念：Quality & Safety by Design、Risk-based Assurance、Evidence-based Verification、Production Readiness、Post-release Assurance。完整討論脈絡、Mermaid 示意、實際驗證方向及採用條件見 [DESIGN-NOTES.md 第 17 節](DESIGN-NOTES.md)；研究證據集中於 [Evolution Track #1](https://github.com/seasu/lazyos/issues/1)。v4.3 採用通用品質安全行為；具體保障方法及成效仍屬研究，不代表任何專案已通過資安或正式發布驗收。
 
 **知識持續累積，規範持續精簡，能力持續進化。**
 
@@ -176,7 +180,7 @@ flowchart TD
 
 1. 下載 [AGENTS.md](AGENTS.md)，放進你的工作目錄。
 2. 在該目錄啟動 AI，直接交代任務。
-3. 專案專屬的指引寫在 `<!-- LAZYOS:END -->` 這一行下面。
+3. 專案專屬指引獨立保存於 PROJECT.md；按需連結既有領域文件。
 
 同一目錄如果有 CLAUDE.md 或 GEMINI.md，部分平台會優先讀它們而略過 AGENTS.md。這時在它們裡面寫一句「請先讀 AGENTS.md」。
 
@@ -205,12 +209,29 @@ flowchart TD
 
 不要直接複製覆蓋。macOS 檔名預設不分大小寫，小寫的 agents.md 也會被蓋掉。
 
-把 LazyOS 的內容貼到原檔最上面，包含開頭與結束標記。原本的專案指引留在結束標記下面。
+先保存原檔與基準版本，將原本專案指引安全遷移至 PROJECT.md 或既有文件，核對無遺漏後再引入完整 LazyOS 核心。
 
 團隊共用的儲存庫要先想清楚。提交之後，同事使用的 AI 也會讀到 LazyOS。
 
 ## 更新
 
-明確指示 AI「更新 LazyOS」即授權此次更新。AI 應從檔案開頭標記的來源取得新版，核對版本及差異，只替換開始與結束標記之間的完整區塊（含標記），驗證專案指引保持不動。不得自行更新既有專案或修改最高原則。
+明確指示 AI「更新 LazyOS」即授權此次更新。AI 應從可信上游取得已核准新版，核對版本及差異，先安全遷移舊版混合指引，再完整替換共用 AGENTS.md，核對 PROJECT.md 與既有知識保持完整。不得自行更新既有專案或修改最高原則。
 
 目前版本寫在 AGENTS.md 第一行的標記裡。
+
+## 一句話開始
+
+「使用 https://github.com/seasu/lazyos 建立這個專案：……」
+
+AI 在實際工具與授權範圍內取得正式核心、共同設計、初始化及驗證。既有專案可說「導入 LazyOS」，升級可說「更新 LazyOS」。不需要安裝 CLI 或建立固定模板。
+
+```mermaid
+flowchart TD
+ A["AGENTS.md｜共用核心"] --> P["PROJECT.md｜專案知識入口"]
+ P --> D["按需載入領域文件"]
+ D --> E["實際工作與驗證"]
+ E -->|"授權內回饋"| R["Evolution Track"]
+ R -->|"證據與所有者核准"| A
+```
+
+Every Project Teaches. Every Project Benefits.
