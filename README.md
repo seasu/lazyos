@@ -227,11 +227,28 @@ AI 在實際工具與授權範圍內取得正式核心、共同設計、初始�
 
 ```mermaid
 flowchart TD
- A["AGENTS.md｜共用核心"] --> P["PROJECT.md｜專案知識入口"]
- P --> D["按需載入領域文件"]
- D --> E["實際工作與驗證"]
- E -->|"授權內回饋"| R["Evolution Track"]
- R -->|"證據與所有者核准"| A
+ H["Human Intent｜產品構想與授權"] --> A["LazyOS AGENTS.md｜共用核心"]
+ A --> L["Bootstrap / Adopt / Upgrade"]
+ L --> P["PROJECT.md｜專案意圖與規範"]
+ P --> K["Domain Knowledge｜按需載入"]
+ K --> W["自主設計、開發、驗證與學習"]
+ W --> O["Complete Product Delivery｜完整產品交付"]
+ W --> F["授權內事件式經驗回饋"]
+ F --> R["Evolution Track｜自主研究與跨專案驗證"]
+ R --> Q{"證據充分且所有者核准？"}
+ Q -->|"是：正式版本"| A
+ Q -->|"否：繼續研究或排除"| R
 ```
 
 Every Project Teaches. Every Project Benefits.
+
+### 新版架構如何分工？
+
+| 層級 | 責任 |
+| --- | --- |
+| AGENTS.md | 同版本共用核心，定義 AI 如何工作 |
+| PROJECT.md | 專案目標、設計意圖、限制及知識索引 |
+| 領域文件 | 按需維護產品、設計、工程及架構知識 |
+| Evolution Track | 接收已授權經驗、主動研究、驗證與提出演進候選 |
+
+完整架構與遷移設計見 [DESIGN-NOTES.md 第 18 節](DESIGN-NOTES.md#18-v43--autonomous-project-lifecycle2026-12-10)。圖示為行為架構，不代表已部署常駐代理。
